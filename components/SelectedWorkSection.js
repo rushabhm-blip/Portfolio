@@ -94,8 +94,8 @@ export function createSelectedWorkSection() {
               <span>Explore case study</span>
               <span class="link-arrow" aria-hidden="true">↗</span>
             </a>
-            <a href="/projects/sajag/#sec-interactive-demo" class="project-case-study-link" id="sajagDemoLink">
-              <span>Interactive demo</span>
+            <a href="https://rushabhm-blip.github.io/Sajag_slide_show_presentation/#1" target="_blank" rel="noopener noreferrer" class="project-case-study-link" id="sajagPresentationLink">
+              <span>Presentation</span>
               <span class="link-arrow" aria-hidden="true">↗</span>
             </a>
           </div>
@@ -375,7 +375,8 @@ export function createSelectedWorkSection() {
     'Explore case study': 'Case study',
     'Explore project': 'Case study',
     'Interactive demo': 'Live demo',
-    'Watch video': 'Video'
+    'Watch video': 'Video',
+    'Presentation': 'Slides'
   };
 
   projectsSection.querySelectorAll('.project-row').forEach((row, i) => {
