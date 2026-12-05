@@ -91,11 +91,11 @@ export function createSelectedWorkSection() {
           </div>
           <div class="project-link-wrapper">
             <a href="/projects/sajag/" class="project-case-study-link" id="sajagExploreLink">
-              <span>Explore case study</span>
+              <span>Version 1</span>
               <span class="link-arrow" aria-hidden="true">↗</span>
             </a>
             <a href="https://rushabhm-blip.github.io/Sajag_slide_show_presentation/#1" target="_blank" rel="noopener noreferrer" class="project-case-study-link" id="sajagPresentationLink">
-              <span>Presentation</span>
+              <span>Version 2 (updated)</span>
               <span class="link-arrow" aria-hidden="true">↗</span>
             </a>
           </div>
@@ -376,7 +376,9 @@ export function createSelectedWorkSection() {
     'Explore project': 'Case study',
     'Interactive demo': 'Live demo',
     'Watch video': 'Video',
-    'Presentation': 'Slides'
+    'Presentation': 'Slides',
+    'Version 1': 'Version 1',
+    'Version 2 (updated)': 'Version 2 (updated)'
   };
 
   projectsSection.querySelectorAll('.project-row').forEach((row, i) => {
