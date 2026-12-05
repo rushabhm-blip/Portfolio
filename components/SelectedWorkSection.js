@@ -117,12 +117,8 @@ export function createSelectedWorkSection() {
             <span class="discipline-capsule capsule-mint">Scrollytelling</span>
           </div>
           <div class="project-link-wrapper">
-            <a href="/projects/snakbite/" class="project-case-study-link" id="fearBetweenUsExploreLink">
-              <span>Version 1</span>
-              <span class="link-arrow" aria-hidden="true">↗</span>
-            </a>
             <a href="https://rushabhm-blip.github.io/Snakebite_dataviz_India/" target="_blank" rel="noopener noreferrer" class="project-case-study-link" id="fearBetweenUsPresentationLink">
-              <span>Version 2 (updated)</span>
+              <span>Presentation</span>
               <span class="link-arrow" aria-hidden="true">↗</span>
             </a>
           </div>
@@ -376,7 +372,7 @@ export function createSelectedWorkSection() {
     'Explore project': 'Case study',
     'Interactive demo': 'Live demo',
     'Watch video': 'Video',
-    'Presentation': 'Slides',
+    'Presentation': 'Presentation',
     'Version 1': 'Version 1',
     'Version 2 (updated)': 'Version 2 (updated)'
   };
