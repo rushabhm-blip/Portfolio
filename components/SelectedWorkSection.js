@@ -118,11 +118,11 @@ export function createSelectedWorkSection() {
           </div>
           <div class="project-link-wrapper">
             <a href="/projects/snakbite/" class="project-case-study-link" id="fearBetweenUsExploreLink">
-              <span>Explore project</span>
+              <span>Version 1</span>
               <span class="link-arrow" aria-hidden="true">↗</span>
             </a>
-            <a href="/projects/snakbite/#snakes-neighbourhood-component" class="project-case-study-link" id="fearBetweenUsDemoLink">
-              <span>Interactive demo</span>
+            <a href="https://rushabhm-blip.github.io/Snakebite_dataviz_India/" target="_blank" rel="noopener noreferrer" class="project-case-study-link" id="fearBetweenUsPresentationLink">
+              <span>Version 2 (updated)</span>
               <span class="link-arrow" aria-hidden="true">↗</span>
             </a>
           </div>
